@@ -16,8 +16,6 @@ PickMyLunch replaces outdated, manual meal ordering systems with a responsive, u
 
 This Wiki is organized into several pages to help you understand the project from different perspectives. Click on any section below to explore:
 
-- **Project Overview:** A summary of the project, its purpose, and key information.
-
 - **Context and Problem Analysis:** A detailed look into the real-world challenges that inspired this solution.
 
 - **Personas:** Profiles of the main users and their needs.
